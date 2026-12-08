@@ -1,8 +1,8 @@
-# 🛒 AcademiaHub E-Commerce Storefront & Admin Platform
+# 🛒 E-Commerce Storefront & Admin Platform
 
 > **Full-Stack PHP & MySQL Storefront with Session/DB Cart Synchronization, Server-Verified Razorpay Checkout, and Protected Admin Analytics Dashboard**
 
-**AcademiaHub E-Commerce** is a full-stack online electronics storefront and administration suite built with **PHP (PDO)**, **MySQL/MariaDB**, **Bootstrap/AdminLTE**, and **TCPDF**. It supports category browsing, product search, dual guest-session and persistent database carts, email-activated customer accounts, server-verified **Razorpay** checkout, and an isolated **Admin Dashboard** for catalog, user, cart, and sales management.
+** E-Commerce** is a full-stack online electronics storefront and administration suite built with **PHP (PDO)**, **MySQL/MariaDB**, **Bootstrap/AdminLTE**, and **TCPDF**. It supports category browsing, product search, dual guest-session and persistent database carts, email-activated customer accounts, server-verified **Razorpay** checkout, and an isolated **Admin Dashboard** for catalog, user, cart, and sales management.
 
 ---
 
