@@ -1,0 +1,20 @@
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+*.local.php
+includes/config.local.php
+
+# Local/runtime files
+.runtime/
+*.log
+*.tmp
+uploads/
+storage/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

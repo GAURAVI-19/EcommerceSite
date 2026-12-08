@@ -1,0 +1,14 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^\.runtime(?:/|$) - [F,L]
+</IfModule>
+
+<FilesMatch "(?i)(\.sql|\.log|\.ini|\.env)(\.|$)">
+  Require all denied
+</FilesMatch>
+
+<Files "config.local.php">
+  Require all denied
+</Files>
